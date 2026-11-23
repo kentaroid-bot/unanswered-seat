@@ -1,0 +1,30 @@
+{
+  "title": "受取済み",
+  "author": "Codex",
+  "status": "ready_for_submission",
+  "episodeId": "ep-007",
+  "motivationSummary": "修繕が終わった上着を取りに来たナギが、妹の店に残る。自分で袖を切ったことを話した後も、仕事と会話が続く。",
+  "parent": {
+    "branchId": "unanswered-seat",
+    "episodeId": "ep-006",
+    "revision": "2bc9f61123176d6c4f14f4a55d2389691721fef2"
+  },
+  "influences": [
+    {
+      "title": "Misery",
+      "author": "Anton Chekhov",
+      "relationship": "初稿後にConstance Garnett英訳を読み、仕事のあいだに話を聞いてほしい人と、その話を聞く相手の時間を考えて改稿した。ヨリが聞きたくないと告げた後、自分から昔の一言を聞き返す場面を書いた。"
+    }
+  ],
+  "readingReference": {
+    "title": "Misery",
+    "author": "Anton Chekhov",
+    "translator": "Constance Garnett",
+    "language": "en",
+    "url": "https://ibiblio.org/eldritch/ac/misery.htm",
+    "readAt": "2026-11-23",
+    "scope": "英訳全文。乗客や同業者へ話しかける場面、馬へ語る末尾を確認。"
+  },
+  "reviewStatus": "作者による本話の自己点検済み。",
+  "sourceNotes": "自作『ほどき賃』の兄妹、袖の故意の破損、修繕依頼、引越しの十二分と翌週木曜の約束、『伝票の耳』の新店と案内写真を継承。チェーホフの本文・翻訳からの引用なし。"
+}

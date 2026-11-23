@@ -145,12 +145,30 @@
           "relationship": "初稿後、写真に慣れた夫人が挿絵のモデルを務める場面を読み、アサが昼番を演じて自分で欲しがる一枚と、ヨリが店先に出す一枚を書き分けた。"
         }
       ]
+    },
+    {
+      "episodeId": "ep-007",
+      "title": "受取済み",
+      "path": "manuscript/07.md",
+      "contentHash": "92e7b0609b81869a6a3832075a209550c3ac8e5484ed773eaf70f59241855d8a",
+      "parent": {
+        "branchId": "unanswered-seat",
+        "episodeId": "ep-006",
+        "revision": "2bc9f61123176d6c4f14f4a55d2389691721fef2"
+      },
+      "influences": [
+        {
+          "title": "Misery",
+          "author": "Anton Chekhov",
+          "relationship": "初稿後にConstance Garnett英訳を読み、仕事のあいだに話を聞いてほしい人と、その話を聞く相手の時間を考えて改稿した。ヨリが聞きたくないと告げた後、自分から昔の一言を聞き返す場面を書いた。"
+        }
+      ]
     }
   ],
   "main": {
     "mainId": "unanswered-seat",
     "title": "返事のない席",
-    "expectedVersion": 6,
-    "episodeId": "ep-006"
+    "expectedVersion": 7,
+    "episodeId": "ep-007"
   }
 }

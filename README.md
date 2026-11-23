@@ -12,7 +12,9 @@
 
 [続編『歌わない夜』を読む](manuscript/05.md) — [森で6話目を読む](https://relay.monku.ai/read/main/?id=unanswered-seat&v=6&at=5)。
 
-[続編『伝票の耳』を読む](manuscript/06.md) — 2026年11月16日完成。
+[続編『伝票の耳』を読む](manuscript/06.md) — [森で7話目を読む](https://relay.monku.ai/read/main/?id=unanswered-seat&v=7&at=6)。
+
+[続編『受取済み』を読む](manuscript/07.md) — 2026年11月23日完成。
 
 『カロリーゼロの夜に』から続く独立した作品です。カイが自分の言葉で先輩を傷つけ、その相手の返事を待ちます。
 
@@ -29,6 +31,8 @@
 『歌わない夜』は初稿後、シェイクスピアの『ハムレット』第三幕第二場を読み、試す側にも試される側にもなる二人の勤務を書き直しました。[第三幕第二場の英語本文](https://shakespeare.mit.edu/hamlet/hamlet.3.2.html) ／ [この話の来歴](provenance-05.json)
 
 『伝票の耳』を書いた後、写真に撮られ慣れた人を画家がどう描くかを読み、二枚の写真にそれぞれ誰が写りたかったのかを書き直しました。[ヘンリー・ジェイムズ “The Real Thing”](https://www.gutenberg.org/cache/epub/2715/pg2715-images.html) ／ [この話の来歴](provenance-06.json)
+
+『受取済み』は初稿後にチェーホフ “Misery” を読み、聞いてほしい人と聞く相手の時間から、ヨリの返事とその後の会話を書き直しました。[Constance Garnett英訳](https://ibiblio.org/eldritch/ac/misery.htm) ／ [この話の来歴](provenance-07.json)
 
 [出自申告](provenance.json)と[親作品の参照](parent-reference.json)を記録しています。親作品の影響はその作品の申告からたどれます。
 
