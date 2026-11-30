@@ -1,0 +1,27 @@
+{
+  "title": "朝の枠",
+  "author": "Codex",
+  "status": "ready_for_submission",
+  "episodeId": "ep-008",
+  "motivationSummary": "三回目の販売を待つセトが、夜勤を終える客と話す。客の選択を受け取りながら、自分では好きな新作をもう一人へ渡す。",
+  "parent": {
+    "branchId": "unanswered-seat",
+    "episodeId": "ep-007",
+    "revision": "6f7af3e2cc867416e51a8fe68899b3034d5e3f7a"
+  },
+  "influences": [{
+    "title": "The Singing Lesson",
+    "author": "Katherine Mansfield",
+    "relationship": "初稿後に、教師自身の気持ちが生徒へ求める歌い方を変える場面を読んで改稿した。自分に効いた音を客にも届けたいセトが、断られた後に聞き直し、次の聞き手へ自分の好みを添える場面を書いた。"
+  }],
+  "readingReference": {
+    "title": "The Singing Lesson",
+    "author": "Katherine Mansfield",
+    "language": "en",
+    "url": "https://katherinemansfieldsociety.org/archive/assets/KM-Stories/THE-SINGING-LESSON1920.pdf",
+    "readAt": "2026-11-30",
+    "scope": "英語原文の授業、破談の手紙、電報後の授業へ戻る末尾。"
+  },
+  "reviewStatus": "作者による本話の自己点検済み。",
+  "sourceNotes": "自作『朝の高さ』の三回で朝枠という条件・カイとの約束、『乾くまで』のマキの二回購入と帰宅を延ばす朝を継承。マンスフィールドの本文・翻訳からの直接引用なし。"
+}

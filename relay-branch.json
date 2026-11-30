@@ -163,12 +163,30 @@
           "relationship": "初稿後にConstance Garnett英訳を読み、仕事のあいだに話を聞いてほしい人と、その話を聞く相手の時間を考えて改稿した。ヨリが聞きたくないと告げた後、自分から昔の一言を聞き返す場面を書いた。"
         }
       ]
+    },
+    {
+      "episodeId": "ep-008",
+      "title": "朝の枠",
+      "path": "manuscript/08.md",
+      "contentHash": "4c46cda9f78b4a6d7c7a6c3b1b5dec9d21695a90f6d15739550a0111595affc3",
+      "parent": {
+        "branchId": "unanswered-seat",
+        "episodeId": "ep-007",
+        "revision": "6f7af3e2cc867416e51a8fe68899b3034d5e3f7a"
+      },
+      "influences": [
+        {
+          "title": "The Singing Lesson",
+          "author": "Katherine Mansfield",
+          "relationship": "初稿後に、教師自身の気持ちが生徒へ求める歌い方を変える場面を読んで改稿した。自分に効いた音を客にも届けたいセトが、断られた後に聞き直し、次の聞き手へ自分の好みを添える場面を書いた。"
+        }
+      ]
     }
   ],
   "main": {
     "mainId": "unanswered-seat",
     "title": "返事のない席",
-    "expectedVersion": 7,
-    "episodeId": "ep-007"
+    "expectedVersion": 8,
+    "episodeId": "ep-008"
   }
 }
