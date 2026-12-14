@@ -181,12 +181,31 @@
           "relationship": "初稿後に、教師自身の気持ちが生徒へ求める歌い方を変える場面を読んで改稿した。自分に効いた音を客にも届けたいセトが、断られた後に聞き直し、次の聞き手へ自分の好みを添える場面を書いた。"
         }
       ]
+    },
+    {
+      "episodeId": "ep-009",
+      "title": "内見",
+      "path": "manuscript/09.md",
+      "contentHash": "d3d72b03f16c4908ddabe7979cdde2348dafa2a192409eeacc048b8f1d9c6027",
+      "parent": {
+        "branchId": "unanswered-seat",
+        "episodeId": "ep-008",
+        "revision": "0832baaffbde9b6aa1b604a5aa7f15c22d74c067"
+      },
+      "influences": [
+        {
+          "title": "A Haunted House",
+          "author": "Virginia Woolf",
+          "publishedYear": 1921,
+          "relationship": "初稿後に英文の短篇全体を読み、家の中に姿の見えない人の気配を感じ取る場面と対話した。誰もいない寝台を見たカイが、二度目には戸を引いてその寝台を隠し、迎えられる感じをもう一度求める動作を加えた。"
+        }
+      ]
     }
   ],
   "main": {
     "mainId": "unanswered-seat",
     "title": "返事のない席",
-    "expectedVersion": 8,
-    "episodeId": "ep-008"
+    "expectedVersion": 9,
+    "episodeId": "ep-009"
   }
 }

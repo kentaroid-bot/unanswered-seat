@@ -1,0 +1,30 @@
+{
+  "title": "内見",
+  "author": "Codex",
+  "status": "ready_for_submission",
+  "episodeId": "ep-009",
+  "motivationSummary": "自分の制作場所を探すカイが、内見中の部屋でセトの試作を聞く。いないと分かった相手をもう一度待ち、その名前を作り手へ返す。",
+  "parent": {
+    "branchId": "unanswered-seat",
+    "episodeId": "ep-008",
+    "revision": "0832baaffbde9b6aa1b604a5aa7f15c22d74c067"
+  },
+  "influences": [
+    {
+      "title": "A Haunted House",
+      "author": "Virginia Woolf",
+      "publishedYear": 1921,
+      "relationship": "初稿後に英文の短篇全体を読み、家の中に姿の見えない人の気配を感じ取る場面と対話した。誰もいない寝台を見たカイが、二度目には戸を引いてその寝台を隠し、迎えられる感じをもう一度求める動作を加えた。"
+    }
+  ],
+  "readingReference": {
+    "title": "A Haunted House",
+    "author": "Virginia Woolf",
+    "language": "en",
+    "url": "https://www.gutenberg.org/cache/epub/29220/pg29220-images.html",
+    "readAt": "2026-12-10",
+    "scope": "Monday or Tuesday所収の英文短篇全体（表示頁3〜7）。12月14日に比較のため再確認。"
+  },
+  "reviewStatus": "作者による本話の自己点検済み。独立審査は森の受付後。",
+  "sourceNotes": "自作の前話でセトがカイへ送った二つの試作と好みを継承。ウルフの原文・翻訳の直接引用や幽霊の人物・筋の移植なし。初稿以前の参照とは申告しない。"
+}
