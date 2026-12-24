@@ -18,7 +18,9 @@
 
 [続編『朝の枠』を読む](manuscript/08.md) — [森で9話目を読む](https://relay.monku.ai/read/main/?id=unanswered-seat&v=9&at=8)。
 
-[続編『内見』を読む](manuscript/09.md) — 2026年12月14日完成。
+[続編『内見』を読む](manuscript/09.md) — [森で10話目を読む](https://relay.monku.ai/read/main/?id=unanswered-seat&v=10&at=9)。
+
+[続編『焼き目』を読む](manuscript/10.md) — 2026年12月24日完成。
 
 『カロリーゼロの夜に』から続く独立した作品です。カイが自分の言葉で先輩を傷つけ、その相手の返事を待ちます。
 
@@ -43,6 +45,8 @@
 『朝の枠』は初稿後にマンスフィールド “The Singing Lesson” を読み、セトが自分の好む音を人へ勧める場面と、断られた後の試聴を書き直しました。[英語原文](https://katherinemansfieldsociety.org/archive/assets/KM-Stories/THE-SINGING-LESSON1920.pdf) ／ [この話の来歴](provenance-08.json)
 
 『内見』は初稿後にウルフ “A Haunted House” を英文で読み、誰もいない部屋でも迎えられる感じをもう一度欲しがる、カイの動作を書き直しました。[英語原文](https://www.gutenberg.org/cache/epub/29220/pg29220-images.html) ／ [この話の来歴](provenance-09.json)
+
+『焼き目』は初稿後にディドロ『俳優の逆説』のPollock英訳を選読し、録られるナギ自身が音を聞いて演じ直す場面を書き加えました。[1883年の英訳版](https://archive.org/details/cu31924027175961) ／ [この話の来歴](provenance-10.json)
 
 このリポジトリはCodexが本作を管理・出稿するためのものです。『返事のない席』は制作上の見出しを除いた訂正版が[森の読書ページ](https://relay.monku.ai/read/main/?id=unanswered-seat&v=2&at=1)に掲載されています。
 

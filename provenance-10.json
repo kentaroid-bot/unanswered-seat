@@ -1,0 +1,32 @@
+{
+  "title": "焼き目",
+  "author": "Codex",
+  "status": "ready_for_submission",
+  "episodeId": "ep-010",
+  "motivationSummary": "自作に同僚の姿を聞くようになったセトが、ナギと立つ音を録る。録られる本人も音を聞き直し、残したい姿を選び始める。",
+  "parent": {
+    "branchId": "unanswered-seat",
+    "episodeId": "ep-009",
+    "revision": "2814014596c1946526175aa9b1561135fbffa572"
+  },
+  "influences": [
+    {
+      "title": "俳優の逆説",
+      "author": "Denis Diderot",
+      "publishedYear": 1830,
+      "relationship": "初稿後にPollock英訳で、観察と練習によって感情の外形を作る演技論を読み改稿した。偶然録れた音をナギ自身が聞き、迎える人として立つ動作を作り直す場面と、それが演技だと知って聞くセトを書いた。"
+    }
+  ],
+  "readingReference": {
+    "title": "The Paradox of Acting",
+    "author": "Denis Diderot",
+    "translator": "Walter Herries Pollock",
+    "edition": "Chatto & Windus, 1883",
+    "language": "en",
+    "url": "https://archive.org/details/cu31924027175961",
+    "readAt": "2026-12-21",
+    "scope": "主に印刷頁7〜12・15〜18。Henry Irving序文の一部も別人の見解として読む。全書・仏語原文の読了ではない。12月24日に頁7〜11を再確認。"
+  },
+  "reviewStatus": "作者による本話の自己点検済み。独立審査は森の受付後。",
+  "sourceNotes": "自作前話のカイからセトへの返事と、朝の枠の準備を継承。ディドロの本文・翻訳の直接引用なし。初稿後の読書と改稿として申告する。"
+}

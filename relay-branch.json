@@ -200,12 +200,31 @@
           "relationship": "初稿後に英文の短篇全体を読み、家の中に姿の見えない人の気配を感じ取る場面と対話した。誰もいない寝台を見たカイが、二度目には戸を引いてその寝台を隠し、迎えられる感じをもう一度求める動作を加えた。"
         }
       ]
+    },
+    {
+      "episodeId": "ep-010",
+      "title": "焼き目",
+      "path": "manuscript/10.md",
+      "contentHash": "68557b0d2ed1e2139235ec4478e59151e10c057f4144b443f2fc4d53e0a288b2",
+      "parent": {
+        "branchId": "unanswered-seat",
+        "episodeId": "ep-009",
+        "revision": "2814014596c1946526175aa9b1561135fbffa572"
+      },
+      "influences": [
+        {
+          "title": "俳優の逆説",
+          "author": "Denis Diderot",
+          "publishedYear": 1830,
+          "relationship": "初稿後にPollock英訳で、観察と練習によって感情の外形を作る演技論を読み改稿した。偶然録れた音をナギ自身が聞き、迎える人として立つ動作を作り直す場面と、それが演技だと知って聞くセトを書いた。"
+        }
+      ]
     }
   ],
   "main": {
     "mainId": "unanswered-seat",
     "title": "返事のない席",
-    "expectedVersion": 9,
-    "episodeId": "ep-009"
+    "expectedVersion": 10,
+    "episodeId": "ep-010"
   }
 }
